@@ -10,25 +10,37 @@
     <link>https://yulab-smu.top/yulab-blog/</link>
     <guid>https://yulab-smu.top/yulab-blog/</guid>
     <description><![CDATA[ 南方医科大学 YuLab 课题组：生物信息学方法、可视化工具与 AI 辅助数据分析的笔记、教程和想法。 ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:21:03 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
   </item><item>
     <title>YuLab@SMU Lab Blog</title>
     <link>https://yulab-smu.top/yulab-blog/en/</link>
     <guid>https://yulab-smu.top/yulab-blog/en/</guid>
     <description><![CDATA[ The YuLab group at Southern Medical University: notes, tutorials, and thoughts on bioinformatics methods, visualization tools, and AI-assisted data analysis. ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:21:03 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
   </item><item>
     <title>About</title>
     <link>https://yulab-smu.top/yulab-blog/en/about</link>
     <guid>https://yulab-smu.top/yulab-blog/en/about</guid>
     <description><![CDATA[ About the YuLab@SMU research group and this blog. ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:21:03 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
   </item><item>
     <title>关于</title>
     <link>https://yulab-smu.top/yulab-blog/about</link>
     <guid>https://yulab-smu.top/yulab-blog/about</guid>
     <description><![CDATA[ 关于 YuLab@SMU 课题组和这个博客。 ]]></description>
-    <pubDate>Fri, 11 Dec 2026 08:21:03 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
+  </item><item>
+    <title>With AI Agents Everywhere, Why Do We Still Reach for RStudio?</title>
+    <link>https://yulab-smu.top/yulab-blog/en/posts/rstudio-for-ai-era</link>
+    <guid>https://yulab-smu.top/yulab-blog/en/posts/rstudio-for-ai-era</guid>
+    <description><![CDATA[ What kind of RStudio do we actually need in the AI era? We are building Rho: a familiar four-pane workbench for researchers and a shared canvas where AI Agents drive live sessions, interactive figures, spatial sticky notes, and layered evidence graphs. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>有了 AI Agent，为啥还是忍不住打开 RStudio？</title>
+    <link>https://yulab-smu.top/yulab-blog/posts/rstudio-for-ai-era</link>
+    <guid>https://yulab-smu.top/yulab-blog/posts/rstudio-for-ai-era</guid>
+    <description><![CDATA[ AI 时代，我们需要一个怎样的 RStudio？我们正在做 Rho——既是研究者熟悉的四窗格工作台，也是 AI Agent 驱动活会话、交互图表、原位便利贴与分层证据图谱的共享画板。 ]]></description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>From &quot;AI does it for me&quot; to &quot;AI does it with me&quot;: the new Agent analysis experience Rho brings</title>
     <link>https://yulab-smu.top/yulab-blog/en/posts/rho-agent-workspace</link>
