@@ -10,25 +10,37 @@
     <link>https://yulab-smu.top/yulab-blog/</link>
     <guid>https://yulab-smu.top/yulab-blog/</guid>
     <description><![CDATA[ 南方医科大学 YuLab 课题组：生物信息学方法、可视化工具与 AI 辅助数据分析的笔记、教程和想法。 ]]></description>
-    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 03:26:04 GMT</pubDate>
   </item><item>
     <title>YuLab@SMU Lab Blog</title>
     <link>https://yulab-smu.top/yulab-blog/en/</link>
     <guid>https://yulab-smu.top/yulab-blog/en/</guid>
     <description><![CDATA[ The YuLab group at Southern Medical University: notes, tutorials, and thoughts on bioinformatics methods, visualization tools, and AI-assisted data analysis. ]]></description>
-    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 03:26:04 GMT</pubDate>
   </item><item>
     <title>About</title>
     <link>https://yulab-smu.top/yulab-blog/en/about</link>
     <guid>https://yulab-smu.top/yulab-blog/en/about</guid>
     <description><![CDATA[ About the YuLab@SMU research group and this blog. ]]></description>
-    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 03:26:04 GMT</pubDate>
   </item><item>
     <title>关于</title>
     <link>https://yulab-smu.top/yulab-blog/about</link>
     <guid>https://yulab-smu.top/yulab-blog/about</guid>
     <description><![CDATA[ 关于 YuLab@SMU 课题组和这个博客。 ]]></description>
-    <pubDate>Fri, 11 Dec 2026 13:49:12 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 03:26:04 GMT</pubDate>
+  </item><item>
+    <title>AI Can Run the Entire Analysis for You—Why Are We Still Saving &#039;Dead Figures&#039;?</title>
+    <link>https://yulab-smu.top/yulab-blog/en/posts/gloss-for-ai-era</link>
+    <guid>https://yulab-smu.top/yulab-blog/en/posts/gloss-for-ai-era</guid>
+    <description><![CDATA[ What kind of scientific figure do we actually need in the AI era? We are building gloss and gloss-tools: sealing computational hard facts in a read-only .gloss core while plugging deterministic silent-error gates, zero-distortion styling translation, and offline sign-off living research units into any mainstream AI workbench. ]]></description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>AI 都能替你跑完分析了，为啥存下来的还是一张张「死图」？</title>
+    <link>https://yulab-smu.top/yulab-blog/posts/gloss-for-ai-era</link>
+    <guid>https://yulab-smu.top/yulab-blog/posts/gloss-for-ai-era</guid>
+    <description><![CDATA[ AI 时代，我们需要一张怎样的科研图表？我们正在做 gloss 与 gloss-tools：以只读 .gloss 源核守住计算硬事实，为任意主流 AI 工作台补上防静默错误门控、零走样改图翻译层与离线可签核的活研究单元。 ]]></description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>With AI Agents Everywhere, Why Do We Still Reach for RStudio?</title>
     <link>https://yulab-smu.top/yulab-blog/en/posts/rstudio-for-ai-era</link>

@@ -1,12 +1,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://yulab-smu.top/yulab-blog/about</loc>
-    <lastmod>2026-12-11T13:49:12.593Z</lastmod>
+    <lastmod>2026-12-12T03:26:04.107Z</lastmod>
   </url><url>
     <loc>https://yulab-smu.top/yulab-blog/en/about</loc>
-    <lastmod>2026-12-11T13:49:12.612Z</lastmod>
+    <lastmod>2026-12-12T03:26:04.127Z</lastmod>
   </url><url>
     <loc>https://yulab-smu.top/yulab-blog/en/</loc>
-    <lastmod>2026-12-11T13:49:12.629Z</lastmod>
+    <lastmod>2026-12-12T03:26:04.141Z</lastmod>
+  </url><url>
+    <loc>https://yulab-smu.top/yulab-blog/en/posts/gloss-for-ai-era</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://yulab-smu.top/yulab-blog/en/posts/rho-agent-workspace</loc>
     <lastmod>2026-11-11T00:00:00.000Z</lastmod>
@@ -15,7 +18,10 @@
     <lastmod>2026-12-11T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://yulab-smu.top/yulab-blog/</loc>
-    <lastmod>2026-12-11T13:49:12.844Z</lastmod>
+    <lastmod>2026-12-12T03:26:04.447Z</lastmod>
+  </url><url>
+    <loc>https://yulab-smu.top/yulab-blog/posts/gloss-for-ai-era</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://yulab-smu.top/yulab-blog/posts/rho-agent-workspace</loc>
     <lastmod>2026-11-11T00:00:00.000Z</lastmod>
