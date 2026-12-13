@@ -10,25 +10,37 @@
     <link>https://yulab-smu.top/yulab-blog/</link>
     <guid>https://yulab-smu.top/yulab-blog/</guid>
     <description><![CDATA[ 南方医科大学 YuLab 课题组：生物信息学方法、可视化工具与 AI 辅助数据分析的笔记、教程和想法。 ]]></description>
-    <pubDate>Sat, 12 Dec 2026 08:37:06 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 04:34:46 GMT</pubDate>
   </item><item>
     <title>YuLab@SMU Lab Blog</title>
     <link>https://yulab-smu.top/yulab-blog/en/</link>
     <guid>https://yulab-smu.top/yulab-blog/en/</guid>
     <description><![CDATA[ The YuLab group at Southern Medical University: notes, tutorials, and thoughts on bioinformatics methods, visualization tools, and AI-assisted data analysis. ]]></description>
-    <pubDate>Sat, 12 Dec 2026 08:37:06 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 04:34:46 GMT</pubDate>
   </item><item>
     <title>About</title>
     <link>https://yulab-smu.top/yulab-blog/en/about</link>
     <guid>https://yulab-smu.top/yulab-blog/en/about</guid>
     <description><![CDATA[ About the YuLab@SMU research group and this blog. ]]></description>
-    <pubDate>Sat, 12 Dec 2026 08:37:06 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 04:34:46 GMT</pubDate>
   </item><item>
     <title>关于</title>
     <link>https://yulab-smu.top/yulab-blog/about</link>
     <guid>https://yulab-smu.top/yulab-blog/about</guid>
     <description><![CDATA[ 关于 YuLab@SMU 课题组和这个博客。 ]]></description>
-    <pubDate>Sat, 12 Dec 2026 08:37:06 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 04:34:46 GMT</pubDate>
+  </item><item>
+    <title>Bringing Google Colab into Rho: Notes from a Detour, a Rewrite, and a 5-Minute Guide</title>
+    <link>https://yulab-smu.top/yulab-blog/en/posts/colab-in-rho</link>
+    <guid>https://yulab-smu.top/yulab-blog/en/posts/colab-in-rho</guid>
+    <description><![CDATA[ What Google Colab is, what genuinely changes once it lives inside Rho as a cooperative plugin, how I caught myself building a lonely mini-webapp and threw it away, and how you can try it yourself in 5 minutes. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>把 Google Colab 装进 Rho：一次走过弯路、推翻重来的插件开发手记</title>
+    <link>https://yulab-smu.top/yulab-blog/posts/colab-in-rho</link>
+    <guid>https://yulab-smu.top/yulab-blog/posts/colab-in-rho</guid>
+    <description><![CDATA[ Google Colab 是什么、把它做成 Rho 插件到底能带来哪些真实改变、我如何从「在壳子里再造一个小网页」的弯路醒悟过来，以及 5 分钟就能亲自上手的完整指引。 ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>AI Can Run the Entire Analysis for You—Why Are We Still Saving &#039;Dead Figures&#039;?</title>
     <link>https://yulab-smu.top/yulab-blog/en/posts/gloss-for-ai-era</link>
@@ -53,18 +65,6 @@
     <guid>https://yulab-smu.top/yulab-blog/posts/rstudio-for-ai-era</guid>
     <description><![CDATA[ AI 时代，我们需要一个怎样的 RStudio？我们正在做 Rho——既是研究者熟悉的四窗格工作台，也是 AI Agent 驱动活会话、交互图表、原位便利贴与分层证据图谱的共享画板。 ]]></description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-  </item><item>
-    <title>From &quot;AI does it for me&quot; to &quot;AI does it with me&quot;: the new Agent analysis experience Rho brings</title>
-    <link>https://yulab-smu.top/yulab-blog/en/posts/rho-agent-workspace</link>
-    <guid>https://yulab-smu.top/yulab-blog/en/posts/rho-agent-workspace</guid>
-    <description><![CDATA[ Introducing Rho: a tool that lets researchers and AI Agents collaborate in the same analysis workspace — it puts what the Agent did, what it produced, and which parts need your decision in concrete places. ]]></description>
-    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-  </item><item>
-    <title>从「AI 给我做」到「AI 带我一起做」：Rho 带来的 Agent 分析新体验</title>
-    <link>https://yulab-smu.top/yulab-blog/posts/rho-agent-workspace</link>
-    <guid>https://yulab-smu.top/yulab-blog/posts/rho-agent-workspace</guid>
-    <description><![CDATA[ 介绍 Rho：一个让研究者和 AI Agent 在同一个分析工作空间里协作的工具——它把 Agent 做了什么、做出来什么、哪些要你决定，都摆在具体的地方。 ]]></description>
-    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
