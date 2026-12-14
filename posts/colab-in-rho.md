@@ -6,8 +6,8 @@ description: Google Colab 是什么、把它做成 Rho 插件到底能带来哪�
 tags:
   - Rho
   - 插件
-  - Google Colab
   - Agent
+  - google-colab
 ---
 
 > 一块好插件，不是「我什么都能包办」，而是「我只把最累的那一环扛下来，再稳稳把接力棒交给你身边顺手的工具」。

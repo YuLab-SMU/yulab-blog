@@ -6,9 +6,9 @@ description: 以 Figure Diff 为中枢，把确定性审计、跨图语义图谱
 tags:
   - gloss
   - Agent
-  - Figure Diff
   - 数据可视化
   - 可重复性
+  - Figure-diff
 ---
 
 > 以 Figure Diff 为中枢，把审计、语义图谱、排版重放、空间批注和证据账本拧成一根绳
